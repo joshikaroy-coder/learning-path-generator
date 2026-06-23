@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Learning Path Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+
+            <button onclick="toggleMode()">
+                🌙 Dark Mode
+            </button>
+
+            <h1>Learning Path Generator</h1>
+
+            <input
+                type="text"
+                id="searchBox"
+                placeholder="Search Domain..."
+                onkeyup="searchDomain()">
+
+            <br><br>
+
+            <select id="course">
+
+                <option value="">Select Domain</option>
+
+                <option value="web">Web Development</option>
+
+                <option value="cyber">Cyber Security</option>
+
+                <option value="ai">AI</option>
+
+                <option value="datascience">Data Science</option>
+
+                <option value="cloud">Cloud Computing</option>
+
+                <option value="devops">DevOps</option>
+
+                <option value="mobile">Mobile Development</option>
+
+                <option value="uiux">UI/UX Design</option>
+
+                <option value="marketing">Digital Marketing</option>
+
+                <option value="python">Python Programming</option>
+
+            </select>
+
+            <button onclick="generatePath()">
+                Generate Roadmap
+            </button>
+
+            <button onclick="downloadPDF()">
+                📄 Download PDF
+            </button>
+
+
+            <div id="result"></div>
+
+        </center>
+
+        <footer>
+            Made by CyberCrack 🚀
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</body>
+
+</html>
